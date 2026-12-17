@@ -12,9 +12,5 @@ Prácticas y material de conceptos y paradigmas de lenguajes de programación, c
      
  --------
  ## Material ##
-  * [Otros finales](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Apuntes%20%2B%20final/Otros%20finales)
-  * [Apuntes 2026](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Apuntes%20%2B%20final/Apuntes%202026)
-  * [Preguntas finales viejos](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/blob/main/Apuntes%20%2B%20final/preguntas-finales-viejos.md)
-  * [Apuntes viejos míos](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Parciales)
   * [Teorías](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Teor%C3%ADas)
     
