@@ -10,5 +10,6 @@ Prácticas y material de conceptos y paradigmas de lenguajes de programación, c
     * [Práctica 5](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/blob/main/Pr%C3%A1cticas/Pr%C3%A1ctica%205%20resuelta.pdf)
      
   * [**Teorías**](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Teor%C3%ADas)
-  * [**Final**]()
+  * **Final**: apuntes, finales viejos con respuestas.
+    * [Finales anteriores](https://github.com/ssofiaavila/CPLP--Informatica-UNLP/tree/main/Final/Finales%20anteriores)
     
